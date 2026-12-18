@@ -3,184 +3,450 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="صفحة شخصية احترافية لـ م. محمد سالم هادي الدوسري - خبير Oracle وMicrosoft، مستشار أتمتة وذكاء اصطناعي، محلل بيانات وحلول رقمية">
-    <meta name="keywords" content="Oracle, APEX, Power BI, أتمتة, ذكاء اصطناعي, تحليل بيانات, تقنية معلومات, محمد الدوسري">
-    <meta name="author" content="م. محمد سالم هادي الدوسري">
     
-    <!-- Open Graph for social sharing -->
-    <meta property="og:title" content="صفحتي الشخصية | م. محمد سالم هادي الدوسري">
-    <meta property="og:description" content="خبير Oracle وMicrosoft | مستشار أتمتة وذكاء اصطناعي | محلل بيانات وحلول رقمية">
-    <meta property="og:type" content="profile">
+    <!-- Page Title -->
+    <title>محمد سالم الدوسري | مهندس تقنية معلومات ومستشار تحول رقمي</title>
+    
+    <!-- Meta Description & Keywords -->
+    <meta name="description" content="محمد سالم الدوسري - مهندس تقنية معلومات، مستشار تحول رقمي والذكاء الاصطناعي، خبير Oracle وMicrosoft، محلل بيانات. أكثر من 20 عاماً من الخبرة في تطوير الأنظمة المؤسسية والتحول الرقمي في الرياض، المملكة العربية السعودية.">
+    <meta name="keywords" content="محمد سالم الدوسري, مستشار تقنية معلومات, تحول رقمي, Oracle APEX, Power BI, الذكاء الاصطناعي, أتمتة سير العمل, الرياض, السعودية">
+    <meta name="author" content="محمد سالم هادي الدوسري">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="محمد سالم الدوسري | مهندس تقنية معلومات ومستشار تحول رقمي">
+    <meta property="og:description" content="خبير في الأنظمة المؤسسية، التحول الرقمي، الذكاء الاصطناعي، وأتمتة سير العمل. أكثر من 20 عاماً من الخبرة في الرياض، المملكة العربية السعودية.">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://msd125.github.io/MyPage/">
-    <meta property="og:image" content="https://msd125.github.io/MyPage/MsdPC.png">
+    <meta property="og:image" content="https://msd125.github.io/MyPage/assets/images/og-image.png">
+    <meta property="og:site_name" content="محمد سالم الدوسري - الهوية الرقمية الاحترافية">
+    <meta property="og:locale" content="ar_SA">
     
-    <title>صفحتي الشخصية | م. محمد سالم هادي الدوسري</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="MsdPC.png">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="محمد سالم الدوسري | مهندس تقنية معلومات ومستشار تحول رقمي">
+    <meta name="twitter:description" content="خبير في الأنظمة المؤسسية، التحول الرقمي، الذكاء الاصطناعي، وأتمتة سير العمل.">
+    <meta name="twitter:image" content="https://msd125.github.io/MyPage/assets/images/og-image.png">
+    <meta name="twitter:creator" content="@msd_net">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://msd125.github.io/MyPage/">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="MsdPC.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="MsdPC.png">
+    <link rel="apple-touch-icon" href="MsdPC.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/sections.css">
+    
+    <!-- Preload critical assets -->
+    <link rel="preload" href="MsdPC.png" as="image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 </head>
-<body>
-    <div class="container">
-        <header class="main-header">
-            <div class="header-bg"></div>
-            <div class="header-content">
-                <img src="MsdPC.png" alt="Profile" class="profile-img">
-                <div class="header-texts">
-                    <h1 id="name">م. محمد سالم هادي الدوسري</h1>
-                    <h2 id="title">خبير Oracle وMicrosoft | مستشار أتمتة وذكاء اصطناعي | محلل بيانات وحلول رقمية</h2>
-                </div>
-                <div class="lang-switch">
-                    <button id="arBtn" class="active">العربية</button>
-                    <button id="enBtn">English</button>
-                </div>
-                <div class="info-block">
-                    <span id="email">msaldossary.sa@gmail.com</span> |
-                    <span id="phone">0555333748</span> |
-                    <span id="location">الرياض – المملكة العربية السعودية</span>
-                </div>
-                <!-- Social Links -->
-                <div class="social-links">
-                    <a href="https://msd.net.sa/" target="_blank" class="social-link" rel="noopener noreferrer">
-                        <span>موقع msd الرسمي</span>
-                    </a>
-                    <a href="https://store.msd.net.sa/" target="_blank" class="social-link" rel="noopener noreferrer">
-                        <span>متجر msd الإلكتروني</span>
-                    </a>
-                    <a href="https://www.tiktok.com/@msd.net" target="_blank" class="social-link" rel="noopener noreferrer">
-                        <span>تيك توك</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/mohammed-aldossary-737454208" target="_blank" class="social-link" rel="noopener noreferrer">
-                        <span>LinkedIn</span>
-                    </a>
-                    <a href="mailto:msaldossary.sa@gmail.com" class="social-link" rel="noopener noreferrer">
-                        <span>إيميل</span>
-                    </a>
-                    <a href="tel:+966555333748" class="social-link" rel="noopener noreferrer">
-                        <span>هاتف</span>
-                    </a>
-                </div>
-            </div>
-        </header>
+<body dir="rtl" data-theme="dark">
 
-        <div class="infographic">
-            <div class="infographic-block" title="سنوات الخبرة">
-                <lord-icon src="https://cdn.lordicon.com/etqbfrgp.json" trigger="loop" delay="1000" class="icon-3d"></lord-icon>
-                <span id="yearsExp">20+</span>
-                <div style="font-size:0.95em;color:#666;">سنة خبرة</div>
-            </div>
-            <div class="infographic-block" title="المشاريع">
-                <lord-icon src="https://cdn.lordicon.com/iltqorsz.json" trigger="loop" delay="1200" class="icon-3d"></lord-icon>
-                <span>50+</span>
-                <div style="font-size:0.95em;color:#666;">مشروع</div>
-            </div>
-            <div class="infographic-block" title="الدورات">
-                <lord-icon src="https://cdn.lordicon.com/ivayzoru.json" trigger="loop" delay="1400" class="icon-3d"></lord-icon>
-                <span>50+</span>
-                <div style="font-size:0.95em;color:#666;">دورة</div>
+    <!-- Skip to Content (Accessibility) -->
+    <a href="#main-content" class="sr-only">التجاوز إلى المحتوى الرئيسي</a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+            <a href="#" class="navbar-brand" aria-label="الصفحة الرئيسية">
+                <span class="logo-mark">MS</span>
+                <span>محمد سالم الدوسري</span>
+            </a>
+            
+            <div class="navbar-links" id="navbar-links">
+                <a href="#about" class="navbar-link" data-ar="عنّي" data-en="About">عنّي</a>
+                <a href="#experience" class="navbar-link" data-ar="الخبرات" data-en="Experience">الخبرات</a>
+                <a href="#expertise" class="navbar-link" data-ar="الخبرات التقنية" data-en="Expertise">الخبرات التقنية</a>
+                <a href="#projects" class="navbar-link" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+                <a href="#achievements" class="navbar-link" data-ar="الإنجازات" data-en="Achievements">الإنجازات</a>
+                <a href="#contact" class="navbar-link" data-ar="التواصل" data-en="Contact">التواصل</a>
+                
+                <div class="lang-switcher" id="lang-switcher">
+                    <button class="lang-btn active" data-lang="ar" aria-label="التحويل إلى العربية">العربية</button>
+                    <button class="lang-btn" data-lang="en" aria-label="Switch to English">English</button>
+                </div>
+                
+                <button class="theme-toggle" id="theme-toggle" aria-label="تغيير السمة" title="الداكن/الفاتح">
+                    <span>����</span>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="فتح القائمة" aria-expanded="false">
+                    <span>☰</span>
+                </button>
             </div>
         </div>
+    </nav>
 
-        <section class="section">
-            <h3 id="summary-title"><lord-icon src="https://cdn.lordicon.com/ajkxzzfb.json" trigger="hover" class="icon-3d"></lord-icon> <span>الملخص المهني</span></h3>
-            <p id="summary">خلال رحلتي المهنية في بناء الإدارات التقنية وتشكيل فرق العمل، نمت لديّ خبرة تراكمية تجاوزت 20 عامًا، سخّرتها في تنفيذ حلول تقنية فعالة ضمن بيئات حكومية وخاصة متنوعة. لا أقتصر على تنفيذ الأنظمة، بل أحرص على فهم السياق المؤسسي، وبناء أدوات رقمية تُحدث فرقًا فعليًا في الإنتاجية وجودة القرار. تخصصي في تطوير حلول Oracle ERP وOracle APEX، إلى جانب أدوات Microsoft الحديثة، منحني فهمًا عميقًا لجوهر الأعمال، بدءًا من تحليل النظم وقواعد البيانات، وانتهاءً بتحليل البيانات الاستراتيجي. أؤمن أن التقنية لا تنجح إلا إذا بُنيت بروح الفريق، وانطلقت من بيئة عمل محفّزة. ولهذا، أحرص على ترسيخ ثقافة التعاون، وتمكين الكفاءات، وتوظيف الذكاء الاصطناعي في أتمتة الإجراءات، لا لمجرد السرعة، بل لتيسير بيئة عمل أكثر سلاسة، تدعم الإنجاز وتفتح آفاقًا جديدة للابتكار المؤسسي.</p>
-        </section>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span class="mobile-brand">محمد سالم الدوسري</span>
+            <button class="mobile-menu-close" id="mobile-menu-close" aria-label="إغلاق القائمة">
+                <span>✕</span>
+            </button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#about" class="mobile-nav-link" data-ar="عنّي" data-en="About">عنّي</a>
+            <a href="#experience" class="mobile-nav-link" data-ar="الخبرات" data-en="Experience">الخبرات</a>
+            <a href="#expertise" class="mobile-nav-link" data-ar="الخبرات التقنية" data-en="Expertise">الخبرات التقنية</a>
+            <a href="#projects" class="mobile-nav-link" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+            <a href="#achievements" class="mobile-nav-link" data-ar="الإنجازات" data-en="Achievements">الإنجازات</a>
+            <a href="#contact" class="mobile-nav-link" data-ar="التواصل" data-en="Contact">التواصل</a>
+        </nav>
+        <div class="lang-switcher" style="margin-bottom: var(--space-6);">
+            <button class="lang-btn active" data-lang="ar">العربية</button>
+            <button class="lang-btn" data-lang="en">English</button>
+        </div>
+        <button class="theme-toggle" id="mobile-theme-toggle" aria-label="تغيير السمة">
+            <span>����</span>
+        </button>
+    </div>
 
-        <section class="section">
-            <h3 id="exp-title"><lord-icon src="https://cdn.lordicon.com/ppyvfomi.json" trigger="hover" class="icon-3d"></lord-icon> <span>الخبرات العملية</span></h3>
-            <ul id="experience" style="margin-top:18px;">
-                <li><b>الإدارة العامة للتعليم بمنطقة الرياض</b> (2012 حتى الآن)<br>معلم تقنية رقمية للمرحلة الثانوية<br>مستشار تقني بإدارة الموارد البشرية تعليم الرياض (تكليف جزئي حالياً)<br>تطوير أنظمة الموارد البشرية باستخدام Oracle APEX وربطها بالشبكة الداخلية<br>تصميم لوحات متابعة الأداء باستخدام Power BI لمسارات التحول وإغلاق الإدارات<br>توثيق الأنظمة وتدريب المستخدمين<br>تطوير نظام "الملف المهني" وإدارته وتحديثه دوريًا</li>
-                <li><b>وزارة التعليم – وكالة الموارد البشرية</b> (سبتمبر 2023 – ديسمبر 2024)<br>تحليل بيانات تحسين مستويات 17,700 معلمة باستخدام Power BI<br>عضو لجنة تطوير بوابة "قادة المستقبل"<br>المشاركة في تطوير البوابة الرسمية لوكالة الموارد البشرية</li>
-                <li><b>شركة مملكة التقسيط</b> (2006 – 2011)<br>مدير تقنية المعلومات واستشاري تطبيقات Oracle ERP<br>تأسيس إدارة تقنية المعلومات والبنية التحتية الرقمية<br>تنفيذ مشاريع الشبكات وخدمات الاتصال وأمن المعلومات<br>تطوير الأنظمة المالية وتكاملها باستخدام Oracle ERP</li>
-                <li><b>شركة إعمار البيادر</b> (2004 – 2006)<br>قائد مشاريع تقنية – مبرمج Oracle ERP<br>تنفيذ مشاريع ERP لصالح دار الأركان ومملكة التقسيط<br>قيادة تطوير الأنظمة بمؤسسة البريد السعودي، وزارة الاتصالات، وهيئة الاتصالات، ووزارة الإسكان</li>
-            </ul>
-        </section>
+    <!-- Hero Section -->
+    <section class="hero" id="hero" aria-label="القسم الرئيسي">
+        <div class="hero-bg"></div>
+        
+        <div class="hero-grid">
+            <!-- Content -->
+            <div class="hero-content">
+                <div class="hero-kicker" data-ar="الهوية الرقمية الاحترافية" data-en="Professional Digital Identity">الهوية الرقمية الاحترافية</div>
+                
+                <h1 class="hero-title">
+                    محمد سالم الدوسري<br>
+                    <span class="highlight" data-ar="مهندس تقنية معلومات | مستشار تحول رقمي والذكاء الاصطناعي" data-en="IT Engineer | Digital Transformation & AI Consultant">مهندس تقنية معلومات | مستشار تحول رقمي والذكاء الاصطناعي</span>
+                </h1>
+                
+                <p class="hero-subtitle" data-ar="أكثر من 20 عاماً من الخبرة في تطوير الأنظمة المؤسسية، Architect حلول Oracle ERP وOracle APEX، تحليل البيانات باستخدام Power BI، وتطوير سير العمل الذكية باستخدام الذكاء الاصطناعي وأتمتة الإجراءات في المؤسسات الحكومية والخاصة." data-en="More than 20 years of experience in developing enterprise systems, architecting Oracle ERP and Oracle APEX solutions, data analytics with Power BI, and building intelligent workflows using AI and process automation in government and private institutions.">
+                    أكثر من 20 عاماً من الخبرة في تطوير الأنظمة المؤسسية، Architect حلول Oracle ERP وOracle APEX، تحليل البيانات باستخدام Power BI، وتطوير سير العمل الذكية باستخدام الذكاء الاصطناعي وأتمتة الإجراءات في المؤسسات الحكومية والخاصة.
+                </p>
+                
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary" data-ar="ابدأ conversación" data-en="Start a Conversation">ابدأ محادثة</a>
+                    <a href="assets/cv/CV.pdf" class="btn btn-outline" data-ar="تحميل السيرة الذاتية" data-en="Download CV" target="_blank" rel="noopener noreferrer">تحميل السيرة الذاتية</a>
+                </div>
+                
+                <div class="hero-metrics">
+                    <div class="hero-metric">
+                        <span class="hero-metric-value" data-ar="20+" data-en="20+">20+</span>
+                        <span class="hero-metric-label" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</span>
+                    </div>
+                    <div class="hero-metric">
+                        <span class="hero-metric-value" data-ar="50+" data-en="50+">50+</span>
+                        <span class="hero-metric-label" data-ar="مشروع" data-en="Projects">مشروع</span>
+                    </div>
+                    <div class="hero-metric">
+                        <span class="hero-metric-value" data-ar="50+" data-en="50+">50+</span>
+                        <span class="hero-metric-label" data-ar="دورة تدريبية" data-en="Training Courses">دورة تدريبية</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Visual -->
+            <div class="hero-visual">
+                <div class="portrait-container">
+                    <div class="portrait-glow"></div>
+                    <img src="MsdPC.png" alt="محمد سالم الدوسري - صورة شخصية احترافية" class="portrait-image" loading="eager">
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll" aria-hidden="true">
+            <div class="hero-scroll-line"></div>
+            <span data-ar="اسحب للأسفل" data-en="Scroll down">اسحب للأسفل</span>
+        </div>
+    </section>
 
-        <section class="section">
-            <h3 id="edu-title"><lord-icon src="https://cdn.lordicon.com/zyzoecaw.json" trigger="hover" class="icon-3d"></lord-icon> <span>المؤهلات العلمية</span></h3>
-            <ul id="education">
-                <li>بكالوريوس تقنية معلومات وحاسب آلي</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h3 id="lang-title"><lord-icon src="https://cdn.lordicon.com/ssvybplt.json" trigger="hover" class="icon-3d"></lord-icon> <span>اللغات</span></h3>
-            <ul id="languages">
-                <li>العربية (اللغة الأم)</li>
-                <li>الإنجليزية (ممتاز)</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h3 id="skills-title"><lord-icon src="https://cdn.lordicon.com/akuwjdzh.json" trigger="hover" class="icon-3d"></lord-icon> <span>المهارات التقنية</span></h3>
-            <ul id="skills">
-                <li>Oracle ERP</li>
-                <li>Oracle APEX</li>
-                <li>Power BI</li>
-                <li>قواعد البيانات</li>
-                <li>n8n وأتمتة سير العمل</li>
-                <li>الذكاء الاصطناعي</li>
-                <li>إدارة المشاريع التقنية</li>
-                <li>تكامل الأنظمة الرقمية</li>
-                <li>أمن المعلومات</li>
-                <li>القيادة وبناء فرق العمل</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h3 id="ach-title"><lord-icon src="https://cdn.lordicon.com/uqpazftn.json" trigger="hover" class="icon-3d"></lord-icon> <span>الإنجازات الرئيسية</span></h3>
-            <ul id="achievements">
-                <li>ترقية نظام الموارد البشرية من Oracle Forms إلى Oracle APEX الحديث</li>
-                <li>توحيد قاعدة بيانات الموظفين وتحسين كفاءة العمليات الإدارية</li>
-                <li>تطوير وإدارة نظام "الملف المهني" وتحسينه بشكل مستمر</li>
-                <li>تصميم لوحات مؤشرات الأداء لمتابعة مسارات التحول والإغلاق</li>
-                <li>بناء أنظمة ذكية لدعم قرارات تحسين مستويات الموظفين في وزارة التعليم</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h3 id="courses-title"><lord-icon src="https://cdn.lordicon.com/egmlnyku.json" trigger="hover" class="icon-3d"></lord-icon> <span>الدورات التدريبية</span></h3>
-            <ul id="courses">
-                <li>تحليل البيانات باستخدام Power BI</li>
-                <li>بناء سير العمل باستخدام n8n</li>
-                <li>إدارة المشاريع الاحترافية</li>
-                <li>الأمن السيبراني والجرائم الرقمية</li>
-                <li>الذكاء الاصطناعي والتحول الرقمي</li>
-                <li>SQL وتحليل قواعد البيانات</li>
-                <li>أكثر من 50 دورة تخصصية</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h3 id="awards-title"><lord-icon src="https://cdn.lordicon.com/xyboiuok.json" trigger="hover" class="icon-3d"></lord-icon> <span>الجوائز وشهادات التقدير</span></h3>
-            <ul id="awards">
-                <li>شهادة شكر من مؤسسة الأمير سلطان بن عبدالعزيز لتطوير نظام المراسلات</li>
-                <li>شهادة شكر من البريد السعودي لتطوير نظام التدريب الإداري</li>
-                <li>شهادة شكر من إدارة تعليم الرياض لتطوير نظام "المساند" باستخدام Oracle APEX</li>
-                <li>شهادة شكر من مدير عام التعليم للمشاركة في لجان التوظيف التعاقدي 1445هـ</li>
-                <li>رخصة مهنية تعليمية من هيئة تقويم التعليم والتدريب – تخصص حاسب آلي</li>
-            </ul>
-        </section>
-
-        <!-- New: Portfolio Section -->
-        <section class="section">
-            <h3 id="portfolio-title"><lord-icon src="https://cdn.lordicon.com/akuwjdzh.json" trigger="hover" class="icon-3d"></lord-icon> <span>مشاريع مختارة</span></h3>
-            <div class="portfolio-grid" id="projects-grid">
-                <!-- Projects will be injected by JavaScript -->
+    <!-- Main Content -->
+    <main id="main-content">
+        
+        <!-- Professional Metrics -->
+        <section class="metrics-section" id="metrics" aria-label="المقاييس المهنية">
+            <div class="container-max">
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="metric-icon">����</div>
+                        <span class="metric-value">20+</span>
+                        <span class="metric-label" data-ar="سنة من الخبرة المهنية" data-en="Years of Professional Experience">سنة من الخبرة المهنية</span>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon">𓂀</div>
+                        <span class="metric-value">50+</span>
+                        <span class="metric-label" data-ar="مشروع تم تنفيذه" data-en="Projects Delivered">مشروع تم تنفيذه</span>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon">𓂃</div>
+                        <span class="metric-value">50+</span>
+                        <span class="metric-label" data-ar="دورة تدريبية معتمدة" data-en="Certified Training Courses">دورة تدريبية معتمدة</span>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <!-- New: Contact Section -->
-        <section class="contact-section">
-            <h3 id="contact-title">تواصل معي</h3>
-            <form id="contactForm" class="contact-form">
-                <input type="text" placeholder="اسمك" required>
-                <input type="email" placeholder="بريدك الإلكتروني" required>
-                <textarea placeholder="رسالتك" required></textarea>
-                <button type="submit" class="contact-btn">إرسال الرسالة</button>
-            </form>
+        <!-- About Me -->
+        <section id="about" class="section-padding" aria-label="عنّي">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data-ar="عنّي" data-en="About Me">عنّي</h2>
+                    <p data-ar="قائد تقني استراتيجي متخصص في تطوير الأنظمة المؤسسية والتحول الرقمي والذكاء الاصطناعي، مع سجل حافل في قيادة فرق العمل وتقديم حلول تقنية متقدمة للمؤسسات الحكومية والخاصة." data-en="Strategic technology leader specializing in enterprise systems development, digital transformation, and artificial intelligence, with a proven track record of leading teams and delivering advanced technical solutions for government and private institutions.">
+                        قائد تقني استراتيجي متخصص في تطوير الأنظمة المؤسسية والتحول الرقمي والذكاء الاصطناعي، مع سجل حافل في قيادة فرق العمل وتقديم حلول تقنية متقدمة للمؤسسات الحكومية والخاصة.
+                    </p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-highlight" data-ar="أنا قائد تقني استراتيجي أمتلك أكثر من عقدين من الخبرة في بناء الإدارات التقنية، تطوير الأنظمة المؤسسية، قيادة مبادرات التحول الرقمي، وتطبيق حلول الذكاء الاصطناعي وأتمتة سير العمل في مؤسسات حكومية وخاصة رائدة." data-en="I am a strategic technology leader with over two decades of experience in building IT departments, developing enterprise systems, leading digital transformation initiatives, and applying AI and workflow automation solutions in leading government and private institutions.">
+                            أنا قائد تقني استراتيجي أمتلك أكثر من عقدين من الخبرة في بناء الإدارات التقنية، تطوير الأنظمة المؤسسية، قيادة مبادرات التحول الرقمي، وتطبيق حلول الذكاء الاصطناعي وأتمتة سير العمل في مؤسسات حكومية وخاصة رائدة.
+                        </p>
+                        
+                        <p data-ar="تخصصي الأساسي يشمل تطوير حلول Oracle ERP وOracle APEX، تحليل البيانات باستخدام Power BI، إدارة المشاريع التقنية، تصميم البنية التحتية الرقمية، وتكامل الأنظمة. أؤمن بأن النجاح التقني لا يأتي من التكنولوجيا وحدها، بل من الجمع بين الفهم العميق للأعمال، روح الفريق، والرؤية الاستراتيجية الواضحة." data-en="My core expertise includes developing Oracle ERP and Oracle APEX solutions, data analysis with Power BI, technical project management, digital infrastructure design, and systems integration. I believe technical success doesn't come from technology alone, but from combining deep business understanding, team spirit, and a clear strategic vision.">
+                            تخصصي الأساسي يشمل تطوير حلول Oracle ERP وOracle APEX، تحليل البيانات باستخدام Power BI، إدارة المشاريع التقنية، تصميم البنية التحتية الرقمية، وتكامل الأنظمة. أؤمن بأن النجاح التقني لا يأتي من التكنولوجيا وحدها، بل من الجمع بين الفهم العميق للأعمال، روح الفريق، والرؤية الاستراتيجية الواضحة.
+                        </p>
+                        
+                        <div class="about-stats">
+                            <div class="about-stat">
+                                <span class="about-stat-value">20+</span>
+                                <span class="about-stat-label" data-ar="سنة خبرة" data-en="Years Experience">سنة خبرة</span>
+                            </div>
+                            <div class="about-stat">
+                                <span class="about-stat-value">50+</span>
+                                <span class="about-stat-label" data-ar="مشروع" data-en="Projects">مشروع</span>
+                            </div>
+                            <div class="about-stat">
+                                <span class="about-stat-value">50+</span>
+                                <span class="about-stat-label" data-ar="دورة" data-en="Courses">دورة</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-visual">
+                        <div class="about-card">
+                            <h4 data-ar="نظام Oracle APEX" data-en="Oracle APEX System">نظام Oracle APEX</h4>
+                            <p data-ar="تطوير أنظمة المؤسسات باستخدام Oracle APEX الحديث" data-en="Developing institutional systems using modern Oracle APEX">تطوير أنظمة المؤسسات باستخدام Oracle APEX الحديث</p>
+                        </div>
+                        <div class="about-card">
+                            <h4 data-ar="تحليل البيانات" data-en="Data Analytics">تحليل البيانات</h4>
+                            <p data=ar="لوحات مؤشرات الأداء باستخدام Power BI" data-en="KPI Dashboards using Power BI">لوحات مؤشرات الأداء باستخدام Power BI</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
-    </div>
 
-    <script src="https://cdn.lordicon.com/lordicon.js"></script>
-    <script src="js/script.js"></script>
+        <!-- Professional Experience Timeline -->
+        <section id="experience" class="section-padding" aria-label="الخبرات العملية">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data-ar="الخبرات العملية" data-en="Professional Experience">الخبرات العملية</h2>
+                    <p data-ar="مسيرة مهنية حافلة بالمناصب القيادية والتقنية في المؤسسات الحكومية والخاصة الرائدة في المملكة العربية السعودية." data-en="A rich professional career with leadership and technical positions in leading government and private institutions in the Kingdom of Saudi Arabia.">
+                        مسيرة مهنية حافلة بالمناصب القيادية والتقنية في المؤسسات الحكومية والخاصة الرائدة في المملكة العربية السعودية.
+                    </p>
+                </div>
+                
+                <div class="experience-timeline" id="timeline">
+                    <!-- Experience items will be injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Expertise & Technology -->
+        <section id="expertise" class="section-padding" aria-label="الخبرات التقنية">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data-ar="الخبرات التقنية" data-en="Technical Expertise">الخبرات التقنية</h2>
+                    <p data-ar="مجموعات المهارات المتخصصة التي أمتلكها، مصنفة حسب المجال التقني." data-en="Specialized skill groups I possess, categorized by technical domain.">
+                        مجموعات المهارات المتخصصة التي أمتلكها، مصنفة حسب المجال التقني.
+                    </p>
+                </div>
+                
+                <div class="expertise-grid" id="expertise-grid">
+                    <!-- Expertise categories will be injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Selected Projects -->
+        <section id="projects" class="section-padding" aria-label="المشاريع المختارة">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data-ar="المشاريع المختارة" data-en="Selected Projects">المشاريع المختارة</h2>
+                    <p data=ar="مشاريع تقنية تم تطويرها وإدارتها، تغطي الأنظمة المؤسسية، تحليل البيانات، والذكاء الاصطناعي." data-en="Technical projects developed and managed, covering enterprise systems, data analytics, and artificial intelligence.">
+                        مشاريع تقنية تم تطويرها وإدارتها، تغطي الأنظمة المؤسسية، تحليل البيانات، والذكاء الاصطناعي.
+                    </p>
+                </div>
+                
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project cards will be injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Achievements -->
+        <section id="achievements" class="section-padding" aria-label="الإنجازات">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data-ar="الإنجازات الرئيسية" data-en="Key Achievements">الإنجازات الرئيسية</h2>
+                    <p data=ar="إنجازات مهنية وتقديرات تم الحصول عليها خلال مسيرتي المهنية في تطوير الأنظمة المؤسسية والتحول الرقمي." data-en="Professional achievements and recognitions received during my career in enterprise systems development and digital transformation.">
+                        إنجازات مهنية وتقديرات تم الحصول عليها خلال مسيرتي المهنية في تطوير الأنظمة المؤسسية والتحول الرقمي.
+                    </p>
+                </div>
+                
+                <div class="achievements-grid" id="achievements-grid">
+                    <!-- Achievement cards will be injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications -->
+        <section id="education" class="section-padding" aria-label="التعليم والشهادات">
+            <div class="container-max">
+                <div class="section-header">
+                    <h2 data=ar="التعليم والشهادات" data-en="Education & Certifications">التعليم والشهادات</h2>
+                    <p data=ar="المؤهلات الأكاديمية والشهادات المهنية والدورات التدريبية المعتمدة." data-en="Academic qualifications, professional certifications, and certified training courses.">
+                        المؤهلات الأكاديمية والشهادات المهنية والدورات التدريبية المعتمدة.
+                    </p>
+                </div>
+                
+                <div class="education-grid" id="education-grid">
+                    <!-- Education items will be injected by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section" aria-label="التواصل">
+            <div class="container-max">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2 data-ar="تواصل معي" data-en="Get in Touch">تواصل معي</h2>
+                        <p data=ar="أنا متاح للمشاريع الجديدة، الاستشارات التقنية، والشراكات الاستراتيجية. لا تتردد في التواصل معي من خلال أي من القنوات التالية." data-en="I am available for new projects, technical consultations, and strategic partnerships. Feel free to contact me through any of the following channels.">
+                            أنا متاح للمشاريع الجديدة، الاستشارات التقنية، والشراكات الاستراتيجية. لا تتردد في التواصل معي من خلال أي من القنوات التالية.
+                        </p>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">✉️</div>
+                            <div class="contact-item-content">
+                                <h4 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h4>
+                                <p>msaldossary.sa@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📞</div>
+                            <div class="contact-item-content">
+                                <h4 data=ar="الهاتف" data-en="Phone">الهاتف</h4>
+                                <p>+966 55 533 3748</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-item-icon">📍</div>
+                            <div class="contact-item-content">
+                                <h4 data-ar="الموقع" data-en="Location">الموقع</h4>
+                                <p>الرياض، المملكة العربية السعودية</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-social">
+                            <a href="https://www.linkedin.com/in/mohammed-aldossary-737454208" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">LinkedIn</a>
+                            <a href="https://www.tiktok.com/@msd.net" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TikTok</a>
+                            <a href="https://msd.net.sa/" target="_blank" rel="noopener noreferrer" aria-label="موقع msd الرسمي">msd.net.sa</a>
+                            <a href="https://store.msd.net.sa/" target="_blank" rel="noopener noreferrer" aria-label="متجر msd الإلكتروني">store.msd.net.sa</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label" data-ar="الاسم الكامل" data-en="Full Name">الاسم الكامل</label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="أدخل اسمك الكامل" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="form-label" data-ar="البريد الإلكتروني" data-en="Email Address">البريد الإلكتروني</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="example@company.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="subject" class="form-label" data-ar="الموضوع" data-en="Subject">الموضوع</label>
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder="موضوع رسالتك" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="form-label" data-ar="الرسالة" data-en="Message">الرسالة</label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="اكتب رسالتك هنا..." required></textarea>
+                            </div>
+                            
+                            <div class="form-message" id="form-message"></div>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;" data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand" data-ar="محمد سالم الدوسري" data-en="Mohammed Salem Aldossary">محمد سالم الدوسري</div>
+            <p class="footer-copy" data-ar="جميع الحقوق محفوظة © 2026 - الهوية الرقمية الاحترافية" data-en="All rights reserved © 2026 - Professional Digital Identity">جميع الحقوق محفوظة © 2026 - الهوية الرقمية الاحترافية</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="back-to-top" class="btn-icon" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+        <span>↑</span>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/config.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "محمد سالم هادي الدوسري",
+        "alternateName": "Mohammed Salem Hadi Aldossary",
+        "jobTitle": "IT Engineer | Digital Transformation Consultant | AI & Automation Specialist | Data Analytics Expert | Oracle & Microsoft Solutions Expert",
+        "worksFor": {
+            "@type": "Organization",
+            "name": "الإدارة العامة للتعليم بمنطقة الرياض"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "الرياض",
+            "addressCountry": "SA"
+        },
+        "email": "msaldossary.sa@gmail.com",
+        "telephone": "+966555333748",
+        "url": "https://msd125.github.io/MyPage/",
+        "sameAs": [
+            "https://www.linkedin.com/in/mohammed-aldossary-737454208",
+            "https://www.tiktok.com/@msd.net",
+            "https://msd.net.sa/",
+            "https://store.msd.net.sa/"
+        ],
+        "knowsAbout": ["Oracle ERP", "Oracle APEX", "Power BI", "Data Analytics", "Artificial Intelligence", "Workflow Automation", "Digital Transformation", "IT Project Management"],
+        "alumniOf": {
+            "@type": "EducationalOrganization",
+            "name": "بكالوريوس تقنية معلومات وحاسب آلي"
+        }
+    }
+    </script>
 </body>
 </html>
