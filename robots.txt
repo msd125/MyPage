@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://msd125.github.io/MyPage/sitemap.xml

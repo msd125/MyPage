@@ -1,47 +1,67 @@
-// =========================================================
-// LANGUAGE — Arabic / English with RTL/LTR switching
-// =========================================================
+/* =========================================================
+   LANGUAGE — Arabic (RTL) / English (LTR) in-place switching
+   Elements:
+     [data-ar][data-en]                       → textContent
+     [data-ar-placeholder][data-en-placeholder] → placeholder
+     [data-ar-label][data-en-label]           → aria-label
+     [data-ar-content][data-en-content]       → content (meta tags)
+   ========================================================= */
 (function () {
     var KEY = 'myPage-lang';
     var lang = 'ar';
-    try { lang = localStorage.getItem(KEY) || 'ar'; } catch (e) {}
+    try { lang = localStorage.getItem(KEY) || 'ar'; } catch (e) { /* storage unavailable */ }
 
-    function t(ar, en) { return lang === 'ar' ? ar : en; }
+    function pick(el, suffix) {
+        return lang === 'ar' ? el.getAttribute('data-ar' + suffix) : el.getAttribute('data-en' + suffix);
+    }
 
     function apply(next) {
         lang = next === 'en' ? 'en' : 'ar';
-        try { localStorage.setItem(KEY, lang); } catch (e) {}
+        try { localStorage.setItem(KEY, lang); } catch (e) { /* storage unavailable */ }
 
-        document.documentElement.lang = lang;
-        document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+        var root = document.documentElement;
+        root.lang = lang;
+        root.dir = lang === 'ar' ? 'rtl' : 'ltr';
 
-        // Text nodes
+        // Text content
         document.querySelectorAll('[data-ar][data-en]').forEach(function (el) {
-            if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') return;
-            el.textContent = lang === 'ar' ? el.getAttribute('data-ar') : el.getAttribute('data-en');
+            var tag = el.tagName;
+            if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+            el.textContent = pick(el, '');
         });
 
         // Placeholders
         document.querySelectorAll('[data-ar-placeholder][data-en-placeholder]').forEach(function (el) {
-            el.setAttribute('placeholder', lang === 'ar' ? el.getAttribute('data-ar-placeholder') : el.getAttribute('data-en-placeholder'));
+            el.setAttribute('placeholder', pick(el, '-placeholder'));
         });
 
-        // Lang buttons state
+        // Aria labels
+        document.querySelectorAll('[data-ar-label][data-en-label]').forEach(function (el) {
+            el.setAttribute('aria-label', pick(el, '-label'));
+        });
+
+        // Meta content / image alt text
+        document.querySelectorAll('[data-ar-content][data-en-content]').forEach(function (el) {
+            var val = lang === 'ar' ? el.getAttribute('data-ar-content') : el.getAttribute('data-en-content');
+            if (el.tagName === 'IMG') el.setAttribute('alt', val);
+            else el.setAttribute('content', val);
+        });
+
+        // Language buttons state
         document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
             var on = btn.getAttribute('data-lang-btn') === lang;
             btn.classList.toggle('active', on);
             btn.setAttribute('aria-pressed', on ? 'true' : 'false');
         });
 
-        // Clear form errors/status language-dependent text
-        document.querySelectorAll('.field-error').forEach(function (el) { el.textContent = ''; });
-        var status = document.getElementById('form-status');
-        if (status) status.textContent = '';
-
         document.dispatchEvent(new CustomEvent('langchange', { detail: lang }));
     }
 
-    window.PageLang = { get: function () { return lang; }, t: t, set: apply };
+    window.PageLang = {
+        get: function () { return lang; },
+        t: function (ar, en) { return lang === 'ar' ? ar : en; },
+        set: apply
+    };
 
     document.addEventListener('click', function (e) {
         var btn = e.target.closest('[data-lang-btn]');
