@@ -1,78 +1,27 @@
-// =========================================
-// THEME - Dark/Light Mode
-// =========================================
+// =========================================================
+// THEME — dark / light with persistence
+// =========================================================
+(function () {
+    var KEY = 'myPage-theme';
+    var root = document.documentElement;
 
-class ThemeManager {
-    constructor() {
-        this.themeKey = 'myPage-theme';
-        this.defaultTheme = 'dark';
-        this.themeToggle = document.getElementById('theme-toggle');
-        this.mobileThemeToggle = document.getElementById('mobile-theme-toggle');
-        this.iconMap = {
-            dark: '🌙',
-            light: '☀️'
-        };
-        
-        this.init();
-    }
-    
-    init() {
-        // Load saved theme or detect system preference
-        const savedTheme = localStorage.getItem(this.themeKey);
-        const systemTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-        const theme = savedTheme || systemTheme;
-        
-        this.setTheme(theme);
-        this.setupEventListeners();
-    }
-    
-    setTheme(theme) {
-        document.documentElement.setAttribute('data-theme', theme);
-        localStorage.setItem(this.themeKey, theme);
-        
-        // Update toggle icons
-        const icon = this.iconMap[theme] || '🌙';
-        
-        if (this.themeToggle) {
-            const iconSpan = this.themeToggle.querySelector('span');
-            if (iconSpan) iconSpan.textContent = icon;
-        }
-        
-        if (this.mobileThemeToggle) {
-            const iconSpan = this.mobileThemeToggle.querySelector('span');
-            if (iconSpan) iconSpan.textContent = icon;
-        }
-    }
-    
-    toggle() {
-        const currentTheme = document.documentElement.getAttribute('data-theme');
-        const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-        this.setTheme(newTheme);
-    }
-    
-    setupEventListeners() {
-        if (this.themeToggle) {
-            this.themeToggle.addEventListener('click', (e) => {
-                e.preventDefault();
-                this.toggle();
-            });
-        }
-        
-        if (this.mobileThemeToggle) {
-            this.mobileThemeToggle.addEventListener('click', (e) => {
-                e.preventDefault();
-                this.toggle();
-            });
-        }
-        
-        // Listen for system theme changes
-        window.matchMedia('(prefers-color-scheme: light)').addEventListener('change', (e) => {
-            if (!localStorage.getItem(this.themeKey)) {
-                this.setTheme(e.matches ? 'light' : 'dark');
-            }
+    function apply(theme) {
+        root.setAttribute('data-theme', theme);
+        try { localStorage.setItem(KEY, theme); } catch (e) {}
+        document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
+            btn.setAttribute('aria-label', theme === 'dark' ? 'التبديل إلى المظهر الفاتح' : 'التبديل إلى المظهر الداكن');
         });
     }
-}
 
-// Initialize theme manager
-const themeManager = new ThemeManager();
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    var initial = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    apply(initial);
+
+    document.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-theme-toggle]');
+        if (!btn) return;
+        var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        apply(next);
+    });
+})();

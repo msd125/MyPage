@@ -1,108 +1,57 @@
-// =========================================
-// ANIMATIONS - Reveal, Counters, Intersection Observer
-// =========================================
+// =========================================================
+// ANIMATIONS — reveal on scroll + counters (accurate, one-shot)
+// =========================================================
+(function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-class AnimationManager {
-    constructor() {
-        this.revealElements = [];
-        this.counterElements = [];
-        this.init();
-    }
-    
-    init() {
-        this.setupRevealAnimations();
-        this.setupCounterAnimations();
-    }
-    
-    setupRevealAnimations() {
-        const elements = document.querySelectorAll('.fade-in, .experience-content, .expertise-category, .project-card, .achievement-card, .education-card, .metric-card, .contact-item');
-        
-        elements.forEach(el => {
-            el.classList.add('fade-in');
-            this.revealElements.push(el);
-        });
-        
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px 0px -50px 0px',
-            threshold: 0.1
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
+    /* ---- Reveal ---- */
+    var revealEls = Array.prototype.slice.call(document.querySelectorAll('[data-reveal]'));
+    if (reduce || !('IntersectionObserver' in window)) {
+        revealEls.forEach(function (el) { el.classList.add('in'); });
+    } else {
+        var ro = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (en) {
+                if (en.isIntersecting) {
+                    en.target.classList.add('in');
+                    obs.unobserve(en.target);
                 }
             });
-        }, observerOptions);
-        
-        this.revealElements.forEach(el => observer.observe(el));
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+        revealEls.forEach(function (el) { ro.observe(el); });
     }
-    
-    setupCounterAnimations() {
-        const counters = document.querySelectorAll('.metric-value, .hero-metric-value');
-        
-        counters.forEach(counter => {
-            const targetValue = counter.getAttribute('data-ar') || counter.textContent;
-            const numericValue = parseInt(targetValue.replace(/\D/g, ''));
-            
-            if (numericValue) {
-                counter.setAttribute('data-target', numericValue);
-                counter.setAttribute('data-original', counter.textContent);
-                this.counterElements.push(counter);
-            }
-        });
-        
-        const observerOptions = {
-            root: null,
-            rootMargin: '0px 0px -100px 0px',
-            threshold: 0.1
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    this.animateCounter(entry.target);
-                    observer.unobserve(entry.target);
+
+    /* ---- Counters ---- */
+    var counters = Array.prototype.slice.call(document.querySelectorAll('[data-count]'));
+
+    function runCounter(el) {
+        var target = parseInt(el.getAttribute('data-count'), 10);
+        if (isNaN(target)) return;
+        if (reduce) { el.textContent = String(target); return; }
+
+        var duration = 1100;
+        var start = null;
+        function step(ts) {
+            if (start === null) start = ts;
+            var p = Math.min((ts - start) / duration, 1);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = String(Math.round(target * eased));
+            if (p < 1) requestAnimationFrame(step);
+            else el.textContent = String(target);
+        }
+        requestAnimationFrame(step);
+    }
+
+    if (reduce || !('IntersectionObserver' in window)) {
+        counters.forEach(function (el) { el.textContent = el.getAttribute('data-count'); });
+    } else {
+        var co = new IntersectionObserver(function (entries, obs) {
+            entries.forEach(function (en) {
+                if (en.isIntersecting) {
+                    runCounter(en.target);
+                    obs.unobserve(en.target);
                 }
             });
-        }, observerOptions);
-        
-        this.counterElements.forEach(counter => observer.observe(counter));
+        }, { threshold: 0.4 });
+        counters.forEach(function (el) { el.textContent = '0'; co.observe(el); });
     }
-    
-    animateCounter(element) {
-        const target = parseInt(element.getAttribute('data-target'));
-        const duration = 2000;
-        const increment = target / (duration / 16);
-        let current = 0;
-        
-        const timer = setInterval(() => {
-            current += increment;
-            
-            if (current >= target) {
-                element.textContent = target + '+';
-                clearInterval(timer);
-            } else {
-                element.textContent = Math.floor(current) + '+';
-            }
-        }, 16);
-    }
-    
-    // Re-trigger animations when language changes
-    refresh() {
-        // Re-observe elements that may have been re-rendered
-        document.querySelectorAll('.fade-in').forEach(el => {
-            el.classList.remove('visible');
-        });
-    }
-}
-
-// Initialize animation manager
-const animationManager = new AnimationManager();
-
-// Listen for language change to refresh animations if needed
-window.addEventListener('langChanged', () => {
-    animationManager.refresh();
-});
+})();
