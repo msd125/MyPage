@@ -8,22 +8,22 @@
 :root {
     color-scheme: dark;
 
-    --bg: #070c16;
-    --bg-elev: #0a1120;
-    --surface: #0d1526;
-    --surface-2: #111c31;
-    --line: rgba(232, 238, 247, .09);
-    --line-strong: rgba(232, 238, 247, .18);
-    --ink: #eef2f8;
-    --ink-soft: #b8c3d4;
-    --muted: #8b97ab;
-    --brass: #c9a55c;
-    --brass-bright: #e0bd77;
-    --brass-ink: #0b1220;
-    --brass-soft: rgba(201, 165, 92, .10);
-    --danger: #e0746f;
-    --shadow: 0 26px 70px rgba(0, 0, 0, .48);
-    --shadow-soft: 0 10px 30px rgba(0, 0, 0, .28);
+    --bg: #071810;
+    --bg-elev: #0a2016;
+    --surface: #0d281b;
+    --surface-2: #123324;
+    --line: rgba(228, 240, 232, .10);
+    --line-strong: rgba(228, 240, 232, .20);
+    --ink: #eef5ef;
+    --ink-soft: #b9cabc;
+    --muted: #8fa797;
+    --brass: #d3b06a;
+    --brass-bright: #e6c98c;
+    --brass-ink: #08170f;
+    --brass-soft: rgba(211, 176, 106, .12);
+    --danger: #e57a72;
+    --shadow: 0 26px 70px rgba(0, 8, 4, .5);
+    --shadow-soft: 0 10px 30px rgba(0, 8, 4, .3);
     --grid-line: rgba(255, 255, 255, .035);
 
     --font-ar: 'IBM Plex Sans Arabic', 'Segoe UI', Tahoma, sans-serif;
@@ -42,23 +42,23 @@
 [data-theme="light"] {
     color-scheme: light;
 
-    --bg: #f5f3ed;
-    --bg-elev: #eeece3;
-    --surface: #fffdf8;
-    --surface-2: #f0ede3;
-    --line: rgba(14, 22, 38, .11);
-    --line-strong: rgba(14, 22, 38, .22);
-    --ink: #0e1626;
-    --ink-soft: #37435a;
-    --muted: #5a657a;
-    --brass: #81601a;
-    --brass-bright: #6f5115;
-    --brass-ink: #fffdf8;
-    --brass-soft: rgba(138, 103, 29, .09);
-    --danger: #b3261e;
-    --shadow: 0 26px 70px rgba(40, 32, 12, .12);
-    --shadow-soft: 0 10px 30px rgba(40, 32, 12, .08);
-    --grid-line: rgba(14, 22, 38, .05);
+    --bg: #eef5ef;
+    --bg-elev: #e3ede6;
+    --surface: #f7faf6;
+    --surface-2: #e8f0e9;
+    --line: rgba(7, 24, 16, .12);
+    --line-strong: rgba(7, 24, 16, .24);
+    --ink: #071810;
+    --ink-soft: #1c3527;
+    --muted: #4c6353;
+    --brass: #7a5a15;
+    --brass-bright: #5f4610;
+    --brass-ink: #f7faf6;
+    --brass-soft: rgba(122, 90, 21, .10);
+    --danger: #a8271f;
+    --shadow: 0 26px 70px rgba(7, 24, 16, .12);
+    --shadow-soft: 0 10px 30px rgba(7, 24, 16, .08);
+    --grid-line: rgba(7, 24, 16, .05);
 }
 
 /* ---------- 2. Reset & base ---------- */
@@ -248,7 +248,7 @@ html[lang="ar"] .brand-sub { font-family: var(--font-ar); font-size: .68rem; let
 /* Drawer */
 .drawer-overlay {
     position: fixed; inset: 0; z-index: 220;
-    background: rgba(3, 6, 12, .6);
+    background: rgba(2, 10, 6, .62);
     -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px);
     opacity: 0; transition: opacity .28s;
 }

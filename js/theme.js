@@ -18,7 +18,7 @@
     }
 
     function syncUi(theme) {
-        if (meta) meta.setAttribute('content', theme === 'dark' ? '#070c16' : '#f5f3ed');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#071810' : '#eef5ef');
         document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
             btn.setAttribute('aria-label', toggleLabel(theme));
             btn.setAttribute('title', toggleLabel(theme));
