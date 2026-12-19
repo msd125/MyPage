@@ -47,6 +47,12 @@
             else el.setAttribute('content', val);
         });
 
+        // Language-matched documents (CV PDF)
+        document.querySelectorAll('[data-cv-pdf]').forEach(function (a) {
+            var href = lang === 'en' ? a.getAttribute('data-pdf-en') : a.getAttribute('data-pdf-ar');
+            if (href) a.setAttribute('href', href);
+        });
+
         // Language buttons state
         document.querySelectorAll('[data-lang-btn]').forEach(function (btn) {
             var on = btn.getAttribute('data-lang-btn') === lang;

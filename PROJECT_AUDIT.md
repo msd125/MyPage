@@ -45,7 +45,7 @@ MsdPC.png             (صورة شخصية 156×208)
 |---|---|---|---|
 | 1 | صفحة واحدة فقط؛ لا صفحات مشاريع ولا دراسات حالة | لا يمكن عرض عمق المنتجات أو بناء SEO طويل الذيل | إنشاء 6 صفحات دراسات حالة + صفحة سيرة ذاتية |
 | 2 | مشروع «حضوري إكسترا» بلا صور حقيقية ولا رابط رغم توفرهما علناً | إضعاف أهم أصل في المعرض | استخدام لقطات المنتج الرسمية من سوق Chrome وربط صفحة المنتج |
-| 3 | لا توجد سيرة ذاتية قابلة للتحميل | زر «حمّل سيرتي الذاتية» غير موجود | إنشاء `cv.html` قابل للطباعة وتوليد `assets/cv/Mohammed-Aldossary-CV.pdf` من البيانات الموثقة |
+| 3 | لا توجد سيرة ذاتية قابلة للتحميل | زر «حمّل سيرتي الذاتية» غير موجود | إنشاء `cv.html` قابل للطباعة وتوليد `assets/cv/Mohammed-Aldossary-CV-AR.pdf` و`-EN.pdf` من النسخ المعتمدة |
 | 4 | لا يوجد `sitemap.xml` ولا `robots.txt` | ضعف الفهرسة | إنشاؤهما |
 | 5 | `og:image` هو الصورة الشخصية 156×208 | مشاركة اجتماعية ضعيفة | توليد صورة OG احترافية 1200×630 |
 | 6 | لا favicon مخصص (يستخدم الصورة الشخصية) | مظهر غير نهائي في التبويب | إنشاء favicon/أيقونات |
@@ -110,7 +110,7 @@ js/theme.js + language.js + navigation.js + animations.js + main.js
 assets/fonts/ (14 woff2)
 assets/img/ (portrait, haduri/*, og-cover, favicons, certificates/haduri-extra-saip-registration.webp)
 assets/certificates/haduri-extra-saip-registration.pdf
-assets/cv/Mohammed-Aldossary-CV.pdf
+assets/cv/Mohammed-Aldossary-CV-AR.pdf + Mohammed-Aldossary-CV-EN.pdf
 sitemap.xml + robots.txt
 PROJECT_AUDIT.md + CONTENT_TODO.md + FINAL_QA_REPORT.md
 ```
